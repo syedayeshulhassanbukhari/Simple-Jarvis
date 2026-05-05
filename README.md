@@ -26,7 +26,32 @@ Jarvis is a local voice assistant that uses Ollama, offline speech-to-text, and 
 ## Run
 python main.py
 
+## GUI (Tkinter)
+python ui_tk.py
+
+The GUI is hands-free. Press Start to begin listening, then speak your command.
+
 ## Usage
 - Press Enter to speak, or type a command
 - Say "open word" or "open file explorer"
 - Say "quit" to exit
+
+## GUI Usage
+- Press Start to begin listening, then speak your command
+
+## Mic Not Responding?
+Set "input_device" in config.json to the correct input index. You can list devices with:
+python -c "import sounddevice as sd; print(sd.query_devices())"
+
+## Open Files, Folders, and Apps
+You can ask Jarvis to open files, folders, or apps.
+
+Examples:
+- open D:\Docs\report.docx
+- open D:\Projects
+- open budget.xlsx
+- open Chrome
+- open Chrome and search GitHub
+
+For file-name search, add allowed roots in config.json under "allowed_roots".
+For app names, add aliases under "app_aliases".

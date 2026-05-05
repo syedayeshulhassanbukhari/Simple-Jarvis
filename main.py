@@ -58,7 +58,7 @@ def main():
         if is_exit_command(text):
             break
 
-        handled, reply = handle_action(text)
+        handled, reply = handle_action(text, cfg)
         if handled:
             print(reply)
             tts.speak(reply)

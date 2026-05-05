@@ -4,7 +4,17 @@
   "system_prompt": "You are Jarvis, a concise local assistant.",
   "vosk_model_path": "D:\\Datasets\\Ollama\\Vosk\\vosk-model-en-us-0.22",
   "sample_rate": 16000,
+  "input_device": null,
   "enable_tts": true,
   "tts_voice": "",
-  "tts_rate": 175
+  "tts_rate": 175,
+  "allowed_roots": [
+    "C:\\Users\\ashBORN\\Desktop",
+    "C:\\Users\\ashBORN\\Documents"
+  ],
+  "app_aliases": {
+    "chrome": "chrome",
+    "edge": "msedge",
+    "vs code": "code"
+  }
 }
