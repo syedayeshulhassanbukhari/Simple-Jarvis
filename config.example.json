@@ -1,0 +1,10 @@
+{
+  "ollama_url": "http://localhost:11434",
+  "ollama_model": "llama3.2:3b",
+  "system_prompt": "You are Jarvis, a concise local assistant.",
+  "vosk_model_path": "D:\\Datasets\\Ollama\\Vosk\\vosk-model-en-us-0.22",
+  "sample_rate": 16000,
+  "enable_tts": true,
+  "tts_voice": "",
+  "tts_rate": 175
+}
